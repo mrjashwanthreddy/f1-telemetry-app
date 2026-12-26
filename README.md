@@ -1,8 +1,6 @@
-![F1 Race Engineer — Java 21   /   Netty   /   WebSocket](docs/banner.svg)
+![Race Engineer · F1 25   /   Netty   /   WebSocket](docs/cover.svg)
 
-<p align="center">
-  <a href="#how-it-works">How it works</a> &nbsp; · &nbsp; <a href="#run-locally"><strong>Run locally</strong></a> &nbsp; · &nbsp; <a href="#try-it">Try it</a> &nbsp; · &nbsp; <a href="https://github.com/mrjashwanthreddy">Developer profile ↗</a>
-</p>
+<p align="center"><a href="#how-it-works">How it works</a>　 /　 <a href="#run-locally"><strong>Run locally</strong></a>　 /　 <a href="#try-it">Try it</a>　 /　 <a href="https://github.com/mrjashwanthreddy#selected-projects">All six projects ↗</a></p>
 
 Follow a lap from **F1 25 UDP packets** to a live browser dashboard. The server decodes the simulator’s binary data, evaluates driving conditions and streams updates to a second screen. Optional AI features add spoken feedback and session analysis.
 
@@ -53,4 +51,4 @@ The [application entry point](src/main/java/com/f1telemetry/F1TelemetryApplicati
 
 ---
 
-**[Jashwanth Reddy Karumudi](https://github.com/mrjashwanthreddy)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/jashwanth-java-developer/) &nbsp; · &nbsp; Next project → [Spring Boot Commerce](https://github.com/mrjashwanthreddy/SpringBootEcommerceApplication)
+[Jashwanth Reddy Karumudi](https://github.com/mrjashwanthreddy) · [LinkedIn](https://www.linkedin.com/in/jashwanth-java-developer/)　 ·　 **[Next · Commerce →](https://github.com/mrjashwanthreddy/SpringBootEcommerceApplication)**
